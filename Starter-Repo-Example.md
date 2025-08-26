@@ -31,7 +31,7 @@ cd <your-assigned-repo-url>
 ```
 
 ### 2) Install
-`npm ci`
+`npm ci` (👈🏻 "clean install", or can just `npm i express`, or any package to trigger your `pkg.json`
 
 #### 3) Run the server (dev mode uses nodemon for auto-restart)
 `npm run dev`
