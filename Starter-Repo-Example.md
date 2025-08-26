@@ -30,20 +30,20 @@ git clone <your-assigned-repo-url>
 cd <your-assigned-repo-url>
 ```
 
-# 2) Install
+### 2) Install
 `npm ci`
 
-# 3) Run the server (dev mode uses nodemon for auto-restart)
+#### 3) Run the server (dev mode uses nodemon for auto-restart)
 `npm run dev`
-# or
+ or
 `npm start`
 
-# 4) Visit the front end
+### 4) Visit the front end
 
 > Open http://localhost:3000 (served from /public)
 
 
-### 📦 package.json
+#### 📦 package.json
 ```json
 {
   "name": "cis486-week1-starter",
@@ -67,7 +67,7 @@ cd <your-assigned-repo-url>
 }
 ```
 
-### 🖥️ app.js (Express Server)
+#### 🖥️ app.js (Express Server)
 
 ```js
 const express = require("express");
@@ -95,7 +95,7 @@ app.listen(PORT, () => {
 ```
 
 
-### 🌐 public/index.html
+#### 🌐 public/index.html
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -124,7 +124,7 @@ app.listen(PORT, () => {
 </html>
 ```
 
-📑 public/main.js
+#### 📑 public/main.js
 ```html
 const btn = document.getElementById("fetchBtn");
 const out = document.getElementById("output");
@@ -208,7 +208,7 @@ jobs:
 }
 ```
 
-## 🧹 .gitignore (<= used GitHub's default Node.js `.gitignore` template 
+### 🧹 .gitignore (<= used GitHub's default Node.js `.gitignore` template 
 
 ```bash 
 # Node
