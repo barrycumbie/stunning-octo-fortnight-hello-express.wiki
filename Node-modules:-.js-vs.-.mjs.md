@@ -56,7 +56,7 @@ With .mjs
 #### 💾 index.mjs
 ```js
 import express from 'express';
-
+```
 
 With "type": "module"
 #### 💾 package.json
