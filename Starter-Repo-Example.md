@@ -21,11 +21,14 @@ cis486-week1-starter/
 ---
 
 ## 🧑‍💻 Quick Start 
-```bash
+
 # 0) Prereqs: Node LTS installed. In VS Code, install the ESLint + REST Client (optional) extensions.
 # 1) Clone your repo
+
+```bash
 git clone <your-assigned-repo-url>
 cd <your-assigned-repo-url>
+```
 
 # 2) Install
 `npm ci`
