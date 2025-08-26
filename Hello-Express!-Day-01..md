@@ -1,7 +1,7 @@
 # Quick Guide
 
 ### Check your prereqs
-1. `Node -v`
+1. `Node -v` (install latest LTS version from Nodejs.org, accept all std config, restart vscode) 
 2. `git -v` (on a gitbash terminal) 
 
 ### On GitHub 
