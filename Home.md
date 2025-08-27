@@ -8,6 +8,7 @@ Welcome to the stunning-octo-fortnight-hello-express wiki!
 * [modules](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/📦-Node-Modules-&-Exports-Cheatsheet)
 * [ethics](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/📄-Primer:-Professional-Codes-of-Ethics-for-Information-Systems)
 * [mongo cxn](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/🗄%EF%B8%8F-Connect-Node.js-to-MongoDB-Atlas-(Without-Mongoose))
+* [mongoose](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/🧭-Mongoose-Step%E2%80%91by%E2%80%91Step-Guide)
 
 
 
