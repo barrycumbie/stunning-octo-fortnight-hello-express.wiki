@@ -84,3 +84,42 @@ Create a .env file:
 * Create a MongoClient with your Atlas URI.
 * Call client.db() to get your database.
 * Use db.collection('name') for CRUD operations.
+
+### 6. CRUD Cheatsheet (Raw Driver)
+Assume:
+`const notes = db.collection('notes');`
+
+****Create
+```js
+await notes.insertOne({ title: "First Note", body: "Hello Atlas!" });
+await notes.insertMany([
+  { title: "Second", body: "More text" },
+  { title: "Third", body: "Even more text" }
+]);
+```
+
+**Read**
+```js
+const all = await notes.find().toArray(); // all docs
+const one = await notes.findOne({ title: "First Note" }); // single doc
+const filtered = await notes.find({ body: /text/ }).toArray(); // regex search
+```
+
+**Update**
+```js
+await notes.updateOne(
+  { title: "First Note" },
+  { $set: { body: "Updated body text" } }
+);
+
+await notes.updateMany(
+  { body: /text/ },
+  { $set: { tag: "updated" } }
+);
+```
+
+**Delete**
+```js
+await notes.deleteOne({ title: "Third" });
+await notes.deleteMany({ tag: "updated" });
+```
