@@ -99,7 +99,7 @@ Other examples: path, http, url.
 * Requiring an ESM module with require() is tricky — prefer sticking to one system.
 
 ## ✅ Key Takeaways
-Ev* ery file = a module.
+* Every file = a module.
 * CommonJS → require/module.exports.
 * ES Modules → import/export.
 * ESM is the modern standard.
