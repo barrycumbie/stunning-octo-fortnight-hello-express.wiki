@@ -52,6 +52,7 @@ w17-18.d29  [fr5-we10]   iii. 📝Final Exam
 * [ethics](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/📄-Primer:-Professional-Codes-of-Ethics-for-Information-Systems)
 * [mongo cxn](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/🗄%EF%B8%8F-Connect-Node.js-to-MongoDB-Atlas-(Without-Mongoose))
 * [mongoose](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/🧭-Mongoose-Step%E2%80%91by%E2%80%91Step-Guide)
+* [mongo hierarchy](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/MongoDB-Atlas-Database-Structure)
 
 
 
