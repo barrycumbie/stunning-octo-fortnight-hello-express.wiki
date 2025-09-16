@@ -24,7 +24,7 @@ w07.d12,d13 [tu30/th2]
  
  October
 w08.d14,d15 [tu7/th9]     i.  📝MINI APP DUE,                          
-                          ii. TEAM FORMS
+                          ii. TEAM FORMATION 
 w09.d16,d17 [tu14/th16]   ii. 📝PROPOSAL ARTIFACTS
 w10.d18,d19 [tu21/th23]   ii. 📝standup mtgs...
 w11.d20,d21 [tu28/th30]         ...
