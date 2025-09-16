@@ -1,6 +1,3 @@
-        * Tech Stack…IT Infra + 
-        * API … IT Arch
-
 
 *Big plans are useless, but planning is priceless.* 
 
