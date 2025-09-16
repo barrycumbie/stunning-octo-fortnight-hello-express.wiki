@@ -1,5 +1,3 @@
-# Knowledge Management
-
 * Everything is a KM problem. 
   * Every IS failure is a KM failure.
 * 💰KNOWLEDGE is an asset (like power, land, money) 
