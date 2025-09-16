@@ -36,12 +36,10 @@ The Agile principles are instantiated into formal methodologies, or perhaps comp
 
 Some of those Dev methods under the umbrella existed prior to and embody some collaborative, visual, or learning aspect of the Agile ethos. 
 
-[agile-umbrella-2.png
-](https://una.instructure.com/courses/81083/files/13094000/preview)
+[agile-umbrella-2.png](!https://una.instructure.com/courses/81083/files/13094000/preview)
 
 
-[Agile-Umbrella.png
-](https://una.instructure.com/courses/81083/files/13094003/preview)
+[Agile-Umbrella.png](!https://una.instructure.com/courses/81083/files/13094003/preview)
  
 
 **Scrum** is probably the most prominent methods; in fact when most of us think of Agile, we are thinking of the scrum methodology. More on this soon. 
