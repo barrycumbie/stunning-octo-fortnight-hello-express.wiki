@@ -1,4 +1,4 @@
-# Concepts to Cover 
+## 🔑 Concepts 
 
 - **AuthN vs. AuthZ**
   - Authentication = “who you are”
@@ -9,6 +9,10 @@
 
 ** 🌟 Stateless **
 > In the context of JWT (JSON Web Tokens), stateless means that the server does not keep session data in memory or in a database to remember which users are logged in. Instead, all the information needed to identify and authorize the user is encoded inside the token itself. Read more: [wiki/stateless]()
+
+
+![](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*6w4W047K69QiksqvkYIySg.png)
+
 ---
 
 ## Code Scaffold (Express + JWT)
