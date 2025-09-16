@@ -88,4 +88,4 @@ router.delete('/:id', requireAuth(['admin']), async (req, res) => {
 });
 ```
 
-** next 👉🏼 ** [wiki/Validation](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/%F0%9F%94%91-JWT-Validation-(Front---Back-End))
+**next 👉🏼** [wiki/Validation](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/%F0%9F%94%91-JWT-Validation-(Front---Back-End))
