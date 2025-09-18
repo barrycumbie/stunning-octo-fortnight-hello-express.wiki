@@ -1,6 +1,9 @@
  HTTP headers are **key-value pairs** included in requests and responses,
 carrying metadata that controls how the client and server communicate.
 
+<img width="800" alt="http headers" src="https://github.com/user-attachments/assets/46f30841-d1b4-4e48-9d64-6364009b918f" />
+
+
 ------------------------------------------------------------------------
 
 ## 1. What are HTTP Headers?
