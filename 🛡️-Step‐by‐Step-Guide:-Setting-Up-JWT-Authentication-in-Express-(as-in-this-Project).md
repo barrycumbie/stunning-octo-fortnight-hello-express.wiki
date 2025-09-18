@@ -160,10 +160,50 @@ app.get('/api/auth/me', authenticateToken, async (req, res) => {
 ---
 
 ## 🎁 Wrap Up.
+### JWT basics (what’s inside)
 - Check out JWT in [jwt.io](https://jwt.io/) to see the payload.
-- Never storing plain text passwords.
-- Stateless authentication is scalable.
-- What happens with an invalid/expired token?
-- How to use the token in Postman or browser dev tools?
+  - A JWT (JSON Web Token) is a compact, URL-safe token that encodes claims about a user.
+  - Structure: header.payload.signature
+  - Header: Algorithm + token type (HS256, JWT)
+  - Payload: Claims (user info, expiry time, etc.)
+  - Signature: Verifies the token wasn’t tampered with
 
+### 🔒 Never storing plain text passwords
+**Why?** If your database is compromised, attackers would see user passwords.
+- Hash passwords using strong algorithms (e.g., bcrypt, Argon2, scrypt).
+- Store only the salted hash, never the raw password.
+- On login, hash the incoming password and compare with the stored hash.
+- JWTs don’t replace password hashing; they’re issued after the user authenticates.
+
+### 🌍 Stateless authentication is scalable
+Traditional sessions:
+- Server stores session state (e.g., in memory/db...MongoDb).
+- Doesn’t scale well across multiple servers without session sharing.
+
+JWT:
+- Server doesn’t store session data.
+- All necessary info is inside the token.
+- Server only needs to validate the token (using the secret/public key).
+- ✅ Works well for distributed systems (microservices, load balancers).
+
+### ⏰ 4. Invalid/expired token handling
+Each JWT has an exp (expiration time).
+* If a client sends an expired/invalid token:
+  * The server rejects it with 401 Unauthorized or 403 Forbidden.
+  * Client must re-authenticate (e.g., login again or refresh token).
+* Invalid token = signature doesn’t match (tampered token, wrong secret).
+* Expired token = valid signature, but exp is in the past.
+
+👉 Many systems use a refresh token strategy:
+* Short-lived JWT (e.g., 15m).
+* Long-lived refresh token (e.g., 7 days).
+* If JWT expires, client requests a new one using the refresh token.
+
+### 🧪 Using JWTs in in browser dev tools
+In Browser Dev Tools:
+* Open Network tab.
+* Make a request with the token in headers: `Authorization: Bearer eyJhbGciOi...`
+Or, if JWT is stored in a cookie:
+* Check under Application → Storage → Cookies.
+* Browser will attach the cookie automatically on requests.
 ---
