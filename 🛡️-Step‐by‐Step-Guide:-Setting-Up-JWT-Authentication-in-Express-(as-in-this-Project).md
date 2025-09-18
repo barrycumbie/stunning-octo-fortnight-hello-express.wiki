@@ -203,6 +203,7 @@ Each JWT has an exp (expiration time).
 In Browser Dev Tools:
 * Open Network tab.
 * Make a request with the token in headers: `Authorization: Bearer eyJhbGciOi...`
+
 Or, if JWT is stored in a cookie:
 * Check under Application → Storage → Cookies.
 * Browser will attach the cookie automatically on requests.
