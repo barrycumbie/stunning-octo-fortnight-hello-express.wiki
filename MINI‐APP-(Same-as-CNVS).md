@@ -16,7 +16,8 @@
 * Functionality: demonstrate CRUD operations (POST, GET, PUT, DELETE), full stack round trip with persistent data
 * Deployment: Render or another PaaS
 * App standards: self-describing, authorship attributed, use of front-end frameworks (normalize.css, Bootstrap 5, jQuery/UI)
-* Submission
+
+### Submission
 * Submit a verbose Pull Request (P/R) to the Class Repository
 * The P/R must update the Class Page with a clean, described reference to your App
 * The P/R must be titled, commented, described, tagged, configured
